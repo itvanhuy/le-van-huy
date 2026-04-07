@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Tóc dài -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M20,40c0,20 5,35 10,40s35,5 40,0s10,-20 10,-40c0,-20 -15,-30 -30,-30S20,20 20,40z" />
+    <!-- Khuôn mặt -->
+    <path
+        android:fillColor="#F1C27D"
+        android:pathData="M50,25c-12,0 -20,10 -20,22s8,22 20,22s20,-10 20,-22S62,25 50,25z" />
+    <!-- Mắt -->
+    <path android:fillColor="#000000" android:pathData="M42,43m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path android:fillColor="#000000" android:pathData="M58,43m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Miệng cười -->
+    <path android:strokeColor="#FF4081" android:strokeWidth="1" android:pathData="M46,58q4,2 8,0" />
+</vector>
